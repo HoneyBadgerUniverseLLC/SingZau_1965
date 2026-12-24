@@ -4,7 +4,7 @@
 
 *Simplicity is the ultimate sophistication.*
 
-SingZau 1965 is a standalone ESP32-based hobby computer from Honey Badger Universe LLC, running its own native C operating system.
+SingZau 1965 is a standalone ESP32-based hobby computer from Honey Badger Universe LLC, running its own native C operating system. Its design is graphical-first: the desktop, rather than a command prompt, is the normal way to operate the computer.
 
 ## Hardware
 
@@ -16,7 +16,9 @@ One ESP32 VGA32 V1.4, a 7-inch VGA monitor, PS/2 keyboard and mouse, FAT32 micro
 
 ## SingZau/OS
 
-A contemporary light graphical desktop, native applications, a retro terminal, SingZau BASIC and a C SDK. HB RetroLink is planned for local resource sharing with other systems, including Vega/OS. SingZau remains its own independent operating system.
+The intended experience is a contemporary light graphical desktop with a mouse-driven launcher, menus, and keyboard navigation. Everyday tasks such as managing files, editing text, drawing, changing settings and starting applications should be accessible from the desktop without requiring shell commands. Applications return to the desktop when closed.
+
+The retro terminal is an optional application for command-line work; SingZau BASIC and the native C SDK support programming on and for the system. HB RetroLink is planned for local resource sharing with other systems, including Vega/OS. SingZau remains its own independent operating system.
 
 ### Planned applications
 

@@ -11,7 +11,7 @@ The photographed board is an ESP32 VGA32 V1.4.
 | Powered speakers | 3.5 mm audio jack; separate speaker power |
 | Board power | Rated 5 V micro-USB supply |
 
-No soldering or additional GPIO wiring. Leave the expansion header and two-pin socket unused.
+No soldering or additional GPIO wiring. Leave the expansion header and two-pin socket unused. The monitor, keyboard and mouse form the primary desktop interface. USB serial is intended for diagnostics and recovery, not everyday operation.
 
 ## Connection diagram
 
