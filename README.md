@@ -1,6 +1,8 @@
 # SingZau 1965
 
-**A breadboard computer for the modern retro-computing enthusiast.**
+**A minimal open-board computer for the modern retro-computing enthusiast.**
+
+*Simplicity is the ultimate sophistication.*
 
 A hobby computing project by **Honey Badger Universe LLC**.
 
@@ -8,36 +10,39 @@ A hobby computing project by **Honey Badger Universe LLC**.
 
 SingZau 1965 is an experimental personal computer that combines the simplicity and spirit of early computing with modern microcontroller technology.
 
-Built around the Raspberry Pi Pico 2, the computer is intended to provide a self-contained computing environment featuring VGA graphics, keyboard and mouse input, removable storage, its own operating system, programming tools, utilities and games.
+Built around a Freenove ESP32-S3 development board and screw-terminal breakout, the computer is intended to provide a self-contained computing environment featuring VGA graphics, keyboard and mouse input, removable storage, its own operating system, programming tools, utilities and games.
 
 The project embraces hands-on electronics, systems programming and the enjoyment of building a computer from individual components.
 
 ## Project Status
 
-**Planning and design stage — December 2026.**
+**Approved hardware design — December 24, 2026.**
 
-The hardware architecture, operating system feature set and initial application collection have been agreed upon. Implementation and hardware qualification remain pending.
+The minimal Freenove hardware architecture, operating system feature set and initial application collection have been agreed upon. Implementation and hardware qualification remain pending.
 
-## Hardware
+## Hardware — Freenove Edition
 
-| Component | Planned specification |
+The approved baseline is a single-processor, open-board computer. The Freenove V1.2 breakout provides accessible screw-terminal connections; only the diagnostic LCD support circuit needs a small solderless breadboard.
+
+| Component | Approved design |
 |---|---|
-| Processor board | Raspberry Pi Pico 2 |
-| Microcontroller | RP2350 |
-| Graphics interface | Digilent Pmod VGA 410-345 |
-| Display | Standard VGA monitor |
-| Target resolution | 640 × 480 |
-| Target color depth | 12-bit RGB444 |
-| Keyboard | USB via OTG |
-| Mouse | USB via OTG |
-| Storage | SPI microSD card |
-| Logic voltage | 3.3 V |
-| Construction | Solderless breadboard |
-| Expansion | Available GPIO interfaces |
+| Processor board | Compatible Freenove ESP32-S3 development board (PSRAM preferred) |
+| Breakout | Freenove ESP32/ESP32-S3 Breakout Board V1.2 |
+| Graphics | Digilent Pmod VGA 410-345 |
+| Main display | 7-inch VGA-capable LCD, separately powered |
+| Video target | 640 × 480 timing, up to RGB444; subject to qualification |
+| Diagnostics | 1602A character LCD with level-shifted GPIO |
+| Input | USB keyboard and mouse through a compact three-port USB hub |
+| Removable storage | USB thumb drive (FAT32) through the same hub |
+| Logic | 3.3 V GPIO; level-shifted 5 V diagnostic LCD |
+| Construction | Open mounting base, standoffs, screw terminals and small breadboard |
+| Expansion | Optional GPIO peripherals, not required for the initial build |
 
-The initial computer will be assembled using existing components, without requiring a custom printed circuit board or enclosure.
+![Freenove reference wiring diagram](docs/freenove-wiring.svg)
 
-Audio and Ethernet are potential optional expansions.
+See the [hardware and exact wiring guide](docs/HARDWARE.md) for screw-terminal assignments, LCD breadboard positions and staged bring-up.
+
+The exact ESP32-S3 revision, native USB host power and hub compatibility, VGA timing and memory budget require verification. The original ESP32, multi-processor configuration, PS/2, microSD, OLED and LED-matrix modules are optional future experiments, not baseline requirements. No custom PCB or enclosure is necessary.
 
 ## SingZau/OS
 
@@ -127,7 +132,7 @@ Designed for experimentation, education and recreational programming, SingZau BA
 - Subroutines
 - Graphics commands
 - File operations
-- Program loading and saving on microSD
+- Program loading and saving on USB storage
 - Example programs
 - Language reference documentation
 
@@ -145,7 +150,7 @@ The planned SDK will include:
 - Example source code
 - Graphics and input interfaces
 - File and storage interfaces
-- Application installation and removal using microSD storage
+- Application installation and removal using USB storage
 - Developer documentation
 
 The objective is to make SingZau 1965 an extensible computing platform rather than a closed collection of built-in applications.
@@ -153,7 +158,7 @@ The objective is to make SingZau 1965 an extensible computing platform rather th
 ## Development Roadmap
 
 - [x] Establish project identity and scope
-- [x] Select initial hardware architecture
+- [x] Approve final minimal Freenove hardware architecture
 - [x] Define operating system features
 - [x] Select 26 bundled applications
 - [x] Plan BASIC interpreter and native SDK
@@ -164,8 +169,8 @@ The objective is to make SingZau 1965 an extensible computing platform rather th
 - [ ] Develop SingZau BASIC
 - [ ] Develop native application SDK
 - [ ] Complete host-based software qualification
-- [ ] Assemble and test physical breadboard computer
-- [ ] Publish build instructions and documentation
+- [ ] Assemble and test physical Freenove computer
+- [ ] Publish hardware-qualified build instructions and documentation
 - [ ] Release the first hardware-qualified version
 
 ## Philosophy
