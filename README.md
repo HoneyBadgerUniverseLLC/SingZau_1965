@@ -28,8 +28,4 @@ A contemporary light graphical desktop, native applications, a retro terminal, S
 
 In development. The initial host tests and ESP32 build have passed. Native applications, drivers, BASIC, SDK, RetroLink and a desktop emulator are in development; physical qualification is pending.
 
-## License
-
-Software licensing will be established before the first source-code release.
-
 Honey Badger Universe LLC.
