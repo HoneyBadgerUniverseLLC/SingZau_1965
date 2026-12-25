@@ -33,3 +33,7 @@ In development. The initial host tests and ESP32 build have passed. Native appli
 Honey Badger Universe LLC.
 
 Original project source is distributed under [GPLv3](LICENSE), subject to existing third-party and component-specific terms.
+
+## Community
+
+Join the [Honey Badger Universe Discord](https://discord.gg/Vu2sq8WYbN) for informal project discussion. Please use GitHub for reproducible bug reports and source changes.
