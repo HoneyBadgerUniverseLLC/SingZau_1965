@@ -31,3 +31,5 @@ The retro terminal is an optional application for command-line work; SingZau BAS
 In development. The initial host tests and ESP32 build have passed. Native applications, drivers, BASIC, SDK, RetroLink and a desktop emulator are in development; physical qualification is pending.
 
 Honey Badger Universe LLC.
+
+Original project source is distributed under [GPLv3](LICENSE), subject to existing third-party and component-specific terms.
