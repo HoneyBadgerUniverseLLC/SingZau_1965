@@ -1,5 +1,9 @@
 # SingZau 1965
 
+<!-- hbu-portfolio-badges -->
+[![License](https://img.shields.io/github/license/James-HoneyBadger/SingZau_1965)](https://github.com/James-HoneyBadger/SingZau_1965/blob/main/LICENSE)
+<!-- /hbu-portfolio-badges -->
+
 [Project Wiki](https://github.com/James-HoneyBadger/SingZau_1965/wiki)
 
 **A little modern computer. Built for the pleasure of computing.**
