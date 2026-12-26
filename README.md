@@ -1,5 +1,7 @@
 # SingZau 1965
 
+[Project Wiki](https://github.com/James-HoneyBadger/SingZau_1965/wiki)
+
 **A little modern computer. Built for the pleasure of computing.**
 
 *Simplicity is the ultimate sophistication.*
